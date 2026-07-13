@@ -45,13 +45,6 @@ graph TD
     style C fill:#0984e3,stroke:#74b9ff,stroke-width:2px,color:#fff
 ```
 
-## Dataset
-This toolkit is **format-agnostic** and does not rely on a specific training dataset. It accepts any standard image format supported by OpenCV (`.jpg`, `.jpeg`, `.png`, `.bmp`, `.tiff`).
-
-For testing, you can use any local images or download free datasets from:
-- [Kaggle Image Datasets](https://www.kaggle.com/datasets?tags=13207-Images)
-- [Unsplash](https://unsplash.com/) for high-resolution photography testing
-
 ## Installation
 
 This project uses **[uv](https://docs.astral.sh/uv/)**, an extremely fast Python package installer and resolver, to manage the environment.
